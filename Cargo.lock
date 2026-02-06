@@ -1002,16 +1002,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7ef8e4b7e61dfe7719bb03c884dc270cd46a82efb40f93e9933b990c5c190c59"
 
 [[package]]
-name = "my_game"
-version = "0.1.0"
-dependencies = [
- "bevy",
- "getrandom",
- "rand",
- "tracing",
-]
-
-[[package]]
 name = "bevy_pbr"
 version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3029,6 +3019,16 @@ checksum = "ddd32fa8935aeadb8a8a6b6b351e40225570a37c43de67690383d87ef170cd08"
 dependencies = [
  "num-traits",
  "pxfm",
+]
+
+[[package]]
+name = "my_game"
+version = "0.1.0"
+dependencies = [
+ "bevy",
+ "getrandom",
+ "rand",
+ "tracing",
 ]
 
 [[package]]
